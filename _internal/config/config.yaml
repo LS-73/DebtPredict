@@ -1,0 +1,164 @@
+# DebtPredict 配置文件
+# 包含模型配置、业务规则、数据处理和GUI设置
+
+# =====================================
+# 模型配置
+# =====================================
+model:
+  # 分类模型配置
+  classification:
+    path: "./models/stacking_model_20251222_194645.pkl"
+    name: "stacking_classifier"
+    type: "ensemble"
+  
+  # 回归模型配置
+  regression:
+    path: "./models/xgb_reg_model_20251222_232441.pkl"
+    name: "xgb_regressor"
+    type: "xgboost"
+  
+  # 模型通用配置
+  common:
+    random_state: 42
+    prob_threshold: 0.5  # 用于筛选回归训练样本的阈值
+
+# =====================================
+# 数据处理配置
+# =====================================
+data:
+  # 字段定义
+  fields:
+    # 分类特征列
+    categorical_cols: ["性别", "平台规模_数字"]
+    
+    # 基础数值特征列
+    base_numeric_cols: ["年龄", "逾期天数"]
+    
+    # 金额相关特征列
+    amount_cols: ["诉讼总额", "APP待还金额", "最低还款额", "借款金额", "委案金额", "利息"]
+    
+    # 目标列
+    target_class_col: "回款明细记录"  # 分类目标：是否回款
+    target_reg_col: "金额"  # 回归目标：回款金额
+  
+  # 特征组合
+  features:
+    all_raw_features: ${data.fields.base_numeric_cols} + ${data.fields.categorical_cols} + ${data.fields.amount_cols}
+    regression_features: ${data.fields.all_raw_features} + ["还款概率"]
+    common_features: ${data.fields.all_raw_features}
+  
+  # 数据清洗配置
+  cleaning:
+    gender_map: {"男": 1, "女": 0}
+    platform_scale_map: {"知名大平台": 1, "小型P2P平台": 2}
+    case_status_map: {"已立案": "立案", "未立案": "未立案", "立案中": "立案中", "撤销": "撤销"}
+
+# =====================================
+# 业务规则配置
+# =====================================
+business:
+  # 回款评级规则（基于分类模型概率）
+  rating_thresholds:
+    A: 0.80  # 高概率回款
+    B: 0.70  # 中高概率回款
+    C: 0.60  # 中等概率回款
+    D: 0.50  # 低概率回款
+    E: 0.00  # 极低保回款概率
+  
+  # 平台规模映射
+  platform_map:
+    "国美": "知名大平台"
+    "哈啰臻有钱": "知名大平台"
+    "好分期": "知名大平台"
+    "哈啰": "知名大平台"
+    "嘉银-你我贷": "知名大平台"
+    "哈啰APP": "知名大平台"
+    "你我贷": "知名大平台"
+    "小花钱包": "知名大平台"
+    "易得花": "知名大平台"
+    "融360(易得花)": "知名大平台"
+    "宜人小贷": "知名大平台"
+    "360": "知名大平台"
+    "360借条": "知名大平台"
+    "360云栖": "知名大平台"
+    "云栖360": "知名大平台"
+    "宜享花": "知名大平台"
+    "美易借钱(原国美易卡)": "知名大平台"
+    "好分期app": "知名大平台"
+    "哈啰贷": "知名大平台"
+    "美易借钱": "知名大平台"
+    "Rong360": "知名大平台"
+    "三六零": "知名大平台"
+    "宜信": "知名大平台"
+    "新浪": "知名大平台"
+    "时光分期": "小型P2P平台"
+    "全民钱包": "小型P2P平台"
+    "桔多多": "小型P2P平台"
+    "桔多多app": "小型P2P平台"
+    "优选": "小型P2P平台"
+    "信用飞": "小型P2P平台"
+    "好会借": "小型P2P平台"
+    "锦程": "小型P2P平台"
+    "期贷": "小型P2P平台"
+    "乐借": "小型P2P平台"
+    "乐享家": "小型P2P平台"
+    "花鸭": "小型P2P平台"
+    "分期易": "小型P2P平台"
+    "人品借款": "小型P2P平台"
+    "乐享借": "小型P2P平台"
+    "好享管家": "小型P2P平台"
+  
+  # 成本参数配置
+  cost_params:
+    collection_cost_per_case: 50.0  # 每案件催收成本
+    litigation_cost_per_case: 500.0  # 每案件诉讼成本
+    recovery_rate_target: 0.30  # 目标回款率
+
+# =====================================
+# 日志配置
+# =====================================
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  datefmt: "%Y-%m-%d %H:%M:%S"
+
+# =====================================
+# GUI配置
+# =====================================
+gui:
+  # 窗口配置
+  window:
+    title: "催收案件预测系统"
+    initial_size: "1000x600"
+    min_size: "800x500"
+  
+  # 样式配置
+  style:
+    font: "Arial"
+    font_size: 12
+    highlight_color: "#FFFF00"  # 预测回款类别为1的行的高亮颜色
+  
+  # 按钮配置
+  buttons:
+    upload_text: "上传要素表"
+    export_text: "导出结果"
+  
+  # 状态栏配置
+  status:
+    ready_message: "就绪 - 请上传要素表文件"
+    processing_message: "正在处理文件：{file_path}"
+
+# =====================================
+# 导出配置
+# =====================================
+export:
+  # Excel配置
+  excel:
+    highlight_color: "FFFFFF00"  # 预测回款类别为1的行的高亮颜色（Excel格式）
+    default_sheet_name: "预测结果"
+  
+  # CSV配置
+  csv:
+    encoding: "utf-8"
+    sep: ","
+    index: false

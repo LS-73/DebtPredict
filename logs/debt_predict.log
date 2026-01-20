@@ -1,0 +1,2082 @@
+2025-12-29 00:19:25,460 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/案件详情2.xlsx
+2025-12-29 00:19:25,460 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/案件详情2.xlsx
+2025-12-29 00:19:25,884 - core.flow_manager - INFO - 数据加载完成 | 行数: 40
+2025-12-29 00:19:25,884 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:19:25,885 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:19:25,898 - core.flow_manager - WARNING - 数据质量提醒：
+  '最低还款额'列缺失值较多（40个，占比100.0%）
+  '借款金额'列缺失值较多（40个，占比100.0%）
+  'APP待还金额'列缺失值较多（40个，占比100.0%）
+
+2025-12-29 00:19:25,899 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:19:25,900 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:19:25,900 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:19:25,903 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:19:25,903 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:19:25,904 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:19:25,905 - core.flow_manager - ERROR - 特征选择失败，缺少字段：['委案金额'] not in index
+2025-12-29 00:19:25,905 - core.flow_manager - ERROR - 全流程执行失败: 缺少字段：['委案金额'] not in index
+2025-12-29 00:19:37,445 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/哈啰20240923&70.csv
+2025-12-29 00:19:37,445 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/哈啰20240923&70.csv
+2025-12-29 00:19:37,448 - core.flow_manager - INFO - 数据加载完成 | 行数: 70
+2025-12-29 00:19:37,449 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:19:37,449 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:19:37,465 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（70个，占比100.0%）
+
+2025-12-29 00:19:37,465 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:19:37,465 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:19:37,466 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:19:37,468 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:19:37,469 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:19:37,469 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:19:37,470 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:19:37,470 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:19:37,470 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:19:37,471 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:19:37,471 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:19:37,471 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:19:38,321 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:19:38,321 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:19:38,321 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:19:38,322 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:19:38,322 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:19:38,330 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:19:38,330 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:19:38,330 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:19:38,330 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:19:38,330 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:19:40,576 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2025-12-29 00:19:40,576 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:19:40,577 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2025-12-29 00:19:40,579 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:19:40,586 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=11632.16, 平均值=11632.16, 最大值=11632.16
+2025-12-29 00:19:40,587 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 70
+2025-12-29 00:19:40,588 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:19:40,588 - core.flow_manager - INFO - 总样本数: 70 | 预计还款样本数: 1
+2025-12-29 00:19:40,588 - core.flow_manager - INFO - 平均还款概率: 0.1746 | 平均预计还款金额: 166.17
+2025-12-29 00:19:43,731 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:19:43,735 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 70
+2025-12-29 00:19:43,735 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:19:43,737 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 20.04, '质量标签': '劣质', '分类回款率R1': 0.0185, '回归回款率R2': '0.0171', '还款概率均值': 0.1746}
+2025-12-29 00:19:43,737 - core.result_formatter - ERROR - 生成批次汇总失败: '还款概率均값'
+2025-12-29 00:19:43,739 - core.result_formatter - ERROR - 详细错误堆栈:
+Traceback (most recent call last):
+  File "D:\PythonProject\DebtPredict\core\result_formatter.py", line 310, in generate_batch_summary
+    'avg_prob': quality_score_result['还款概率均값'],
+KeyError: '还款概率均값'
+
+2025-12-29 00:21:34,477 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/案件详情3.xlsx
+2025-12-29 00:21:34,477 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/案件详情3.xlsx
+2025-12-29 00:21:34,737 - core.flow_manager - INFO - 数据加载完成 | 行数: 40
+2025-12-29 00:21:34,737 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:21:34,737 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:21:34,741 - core.flow_manager - ERROR - 列'利息'中检测到1个无效值，示例: ['好']
+2025-12-29 00:21:34,745 - core.flow_manager - ERROR - 数值列包含无效数据：
+列'利息'包含1个无效值（如：'好'）
+2025-12-29 00:21:34,746 - core.flow_manager - ERROR - 全流程执行失败: 数值列包含无效数据：
+列'利息'包含1个无效值（如：'好'）
+2025-12-29 00:21:44,569 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/哈啰20240923&70.csv
+2025-12-29 00:21:44,569 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/哈啰20240923&70.csv
+2025-12-29 00:21:44,573 - core.flow_manager - INFO - 数据加载完成 | 行数: 70
+2025-12-29 00:21:44,573 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:21:44,574 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:21:44,591 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（70个，占比100.0%）
+
+2025-12-29 00:21:44,591 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:21:44,591 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:21:44,591 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:21:44,595 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:21:44,596 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:21:44,596 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:21:44,597 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:21:44,598 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:21:44,598 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:21:44,598 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:21:44,598 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:21:44,598 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:21:44,878 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:21:44,878 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:21:44,879 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:44,879 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:44,879 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:44,888 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:21:44,888 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:21:44,888 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:21:44,888 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:21:44,888 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:21:46,374 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2025-12-29 00:21:46,374 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:21:46,376 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2025-12-29 00:21:46,380 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:21:46,387 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=11632.16, 平均值=11632.16, 最大值=11632.16
+2025-12-29 00:21:46,388 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 70
+2025-12-29 00:21:46,389 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:21:46,389 - core.flow_manager - INFO - 总样本数: 70 | 预计还款样本数: 1
+2025-12-29 00:21:46,389 - core.flow_manager - INFO - 平均还款概率: 0.1746 | 平均预计还款金额: 166.17
+2025-12-29 00:21:48,081 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:21:48,088 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 70
+2025-12-29 00:21:48,088 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:21:48,090 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 20.04, '质量标签': '劣质', '分类回款率R1': 0.0185, '回归回款率R2': '0.0171', '还款概率均值': 0.1746}
+2025-12-29 00:21:48,090 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:21:59,226 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2025-12-29 00:21:59,226 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2025-12-29 00:21:59,246 - core.flow_manager - INFO - 数据加载完成 | 行数: 66
+2025-12-29 00:21:59,246 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:21:59,247 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:21:59,268 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（56个，占比84.8%）
+
+2025-12-29 00:21:59,269 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:21:59,269 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:21:59,270 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:21:59,272 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:21:59,273 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:21:59,273 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:21:59,274 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:21:59,274 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:21:59,274 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:21:59,276 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:21:59,276 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:21:59,276 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:21:59,314 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:21:59,314 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:21:59,314 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:59,314 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:59,314 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:21:59,322 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:21:59,322 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:21:59,322 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:21:59,322 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:21:59,322 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:21:59,348 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2025-12-29 00:21:59,348 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:21:59,349 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7 个
+2025-12-29 00:21:59,352 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:21:59,362 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=468.43, 平均值=2755.36, 最大值=14414.15
+2025-12-29 00:21:59,362 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 66
+2025-12-29 00:21:59,363 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:21:59,363 - core.flow_manager - INFO - 总样本数: 66 | 预计还款样本数: 7
+2025-12-29 00:21:59,363 - core.flow_manager - INFO - 平均还款概率: 0.1941 | 平均预计还款金额: 292.23
+2025-12-29 00:22:00,695 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:22:00,704 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 66
+2025-12-29 00:22:00,704 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:22:00,711 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 43.83, '质量标签': '劣质', '分类回款率R1': 0.0437, '回归回款率R2': '0.1058', '还款概率均值': 0.1941}
+2025-12-29 00:22:00,711 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:22:13,694 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/延安20221117宜信30.csv
+2025-12-29 00:22:13,694 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/延安20221117宜信30.csv
+2025-12-29 00:22:13,712 - core.flow_manager - INFO - 数据加载完成 | 行数: 30
+2025-12-29 00:22:13,712 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:22:13,713 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:22:13,726 - core.flow_manager - WARNING - 数据质量提醒：
+  '最低还款额'列缺失值较多（30个，占比100.0%）
+  '借款金额'列缺失值较多（30个，占比100.0%）
+  'APP待还金额'列缺失值较多（30个，占比100.0%）
+
+2025-12-29 00:22:13,726 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:22:13,727 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:22:13,727 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:22:13,729 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:22:13,730 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:22:13,731 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:22:13,732 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:22:13,732 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:22:13,732 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:22:13,734 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:22:13,734 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:22:13,734 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:22:13,769 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:22:13,769 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:22:13,769 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:22:13,769 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:22:13,770 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:22:13,777 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:22:13,777 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:22:13,777 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:22:13,777 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:22:13,777 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:22:13,801 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2025-12-29 00:22:13,802 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:22:13,803 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 8 个
+2025-12-29 00:22:13,804 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:22:13,812 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=7340.00, 平均值=8998.94, 最大值=11071.96
+2025-12-29 00:22:13,813 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 30
+2025-12-29 00:22:13,814 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:22:13,814 - core.flow_manager - INFO - 总样本数: 30 | 预计还款样本数: 8
+2025-12-29 00:22:13,814 - core.flow_manager - INFO - 平均还款概率: 0.3827 | 平均预计还款金额: 2399.72
+2025-12-29 00:22:15,402 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:22:15,408 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 30
+2025-12-29 00:22:15,408 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:22:15,410 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 69.14, '质量标签': '优质', '分类回款率R1': 0.2607, '回归回款率R2': '0.2514', '还款概率均值': 0.3827}
+2025-12-29 00:22:15,410 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:28:01,399 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2025-12-29 00:28:01,399 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2025-12-29 00:28:01,489 - core.flow_manager - INFO - 数据加载完成 | 行数: 6823
+2025-12-29 00:28:01,489 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:28:01,491 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:28:01,737 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（6823个，占比100.0%）
+
+2025-12-29 00:28:01,738 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:28:01,739 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:28:01,747 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:28:01,824 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:28:01,825 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:28:01,826 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:28:01,829 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:28:01,829 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:28:01,829 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:28:01,829 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:28:01,829 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:28:01,829 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:28:02,175 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:28:02,175 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:28:02,176 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:28:02,176 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:28:02,176 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:28:02,189 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:28:02,189 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:28:02,189 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:28:02,189 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:28:02,189 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:28:09,504 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 3
+2025-12-29 00:28:09,504 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:28:09,508 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 3 个
+2025-12-29 00:28:09,510 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:28:09,522 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=3684.59, 平均值=3772.24, 最大值=3890.70
+2025-12-29 00:28:09,523 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 6823
+2025-12-29 00:28:09,524 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:28:09,524 - core.flow_manager - INFO - 总样本数: 6823 | 预计还款样本数: 3
+2025-12-29 00:28:09,524 - core.flow_manager - INFO - 平均还款概率: 0.0089 | 平均预计还款金额: 1.66
+2025-12-29 00:28:13,063 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:28:13,203 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 6823
+2025-12-29 00:28:13,203 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:28:13,206 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 0.61, '质量标签': '劣质', '分类回款率R1': 0.0003, '回归回款率R2': '0.0002', '还款概率均值': 0.0089}
+2025-12-29 00:28:13,207 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:29:39,632 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2025-12-29 00:29:39,633 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2025-12-29 00:29:39,636 - core.flow_manager - INFO - 数据加载完成 | 行数: 66
+2025-12-29 00:29:39,636 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:29:39,637 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:29:39,654 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（56个，占比84.8%）
+
+2025-12-29 00:29:39,654 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:29:39,654 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:29:39,655 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:29:39,657 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:29:39,658 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:29:39,658 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:29:39,659 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:29:39,659 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:29:39,659 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:29:39,659 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:29:39,660 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:29:39,660 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:29:39,932 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:29:39,933 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:29:39,933 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:29:39,933 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:29:39,933 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:29:39,941 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:29:39,942 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:29:39,942 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:29:39,942 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:29:39,942 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:29:47,279 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2025-12-29 00:29:47,279 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:29:47,285 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7 个
+2025-12-29 00:29:47,291 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:29:47,308 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=468.43, 平均值=2755.36, 最大值=14414.15
+2025-12-29 00:29:47,309 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 66
+2025-12-29 00:29:47,310 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:29:47,310 - core.flow_manager - INFO - 总样本数: 66 | 预计还款样本数: 7
+2025-12-29 00:29:47,310 - core.flow_manager - INFO - 平均还款概率: 0.1941 | 平均预计还款金额: 292.23
+2025-12-29 00:29:48,529 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:29:48,534 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 66
+2025-12-29 00:29:48,534 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:29:48,541 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 43.83, '质量标签': '劣质', '分类回款率R1': 0.0437, '回归回款率R2': '0.1058', '还款概率均值': 0.1941}
+2025-12-29 00:29:48,541 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:34:04,695 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/全民钱包20250414&30.csv
+2025-12-29 00:34:04,696 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/全民钱包20250414&30.csv
+2025-12-29 00:34:04,701 - core.flow_manager - INFO - 数据加载完成 | 行数: 30
+2025-12-29 00:34:04,701 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:34:04,701 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:34:04,729 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（30个，占比100.0%）
+
+2025-12-29 00:34:04,729 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:34:04,730 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:34:04,731 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:34:04,734 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:34:04,736 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:34:04,737 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:34:04,739 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:34:04,739 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:34:04,739 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:34:04,739 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:34:04,740 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:34:04,740 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:34:05,100 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:34:05,100 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:34:05,100 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:34:05,100 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:34:05,100 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:34:05,109 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:34:05,110 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:34:05,110 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:34:05,110 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:34:05,110 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:34:06,654 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 0
+2025-12-29 00:34:06,654 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 0 个
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 无满足条件的样本，跳过回归预测
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 30
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 总样本数: 30 | 预计还款样本数: 0
+2025-12-29 00:34:06,656 - core.flow_manager - INFO - 平均还款概率: 0.1200 | 平均预计还款金额: 0.00
+2025-12-29 00:34:08,283 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:34:08,287 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 30
+2025-12-29 00:34:08,287 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:34:08,292 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 6.0, '质量标签': '劣质', '分类回款率R1': 0.0, '回归回款率R2': '0.0', '还款概率均值': 0.12}
+2025-12-29 00:34:08,292 - core.result_formatter - INFO - 批次汇总生成完成
+2025-12-29 00:40:20,272 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/龙潭20231023好分期1000.csv
+2025-12-29 00:40:20,273 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/龙潭20231023好分期1000.csv
+2025-12-29 00:40:20,293 - core.flow_manager - INFO - 数据加载完成 | 行数: 146
+2025-12-29 00:40:20,293 - core.flow_manager - INFO - 开始数据清洗...
+2025-12-29 00:40:20,293 - core.flow_manager - INFO -   清洗数值列...
+2025-12-29 00:40:20,310 - core.flow_manager - WARNING - 数据质量提醒：
+  '最低还款额'列缺失值较多（146个，占比100.0%）
+  '借款金额'列缺失值较多（146个，占比100.0%）
+  'APP待还金额'列缺失值较多（146个，占比100.0%）
+
+2025-12-29 00:40:20,310 - core.flow_manager - INFO -   清洗性别列...
+2025-12-29 00:40:20,311 - core.flow_manager - INFO -   清洗立案状态列...
+2025-12-29 00:40:20,311 - core.flow_manager - INFO -   清洗平台规模列...
+2025-12-29 00:40:20,317 - core.flow_manager - INFO -   计算汇总金额...
+2025-12-29 00:40:20,318 - core.flow_manager - INFO -   转换分类列类型...
+2025-12-29 00:40:20,319 - core.flow_manager - INFO -   选择特征列...
+2025-12-29 00:40:20,320 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2025-12-29 00:40:20,320 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2025-12-29 00:40:20,320 - core.flow_manager - INFO - 加载模型...
+2025-12-29 00:40:20,320 - core.model_loader - INFO - 开始加载所有模型
+2025-12-29 00:40:20,320 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:40:20,320 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\stacking_model_20251222_194645.pkl
+2025-12-29 00:40:20,578 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:40:20,578 - core.model_loader - INFO - 堆叠分类模型加载成功
+2025-12-29 00:40:20,579 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:40:20,579 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:40:20,579 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\models\xgb_reg_model_20251222_232441.pkl
+2025-12-29 00:40:20,586 - core.model_loader - INFO - ✅ 模型加载完成
+2025-12-29 00:40:20,587 - core.model_loader - INFO - 回归模型加载成功
+2025-12-29 00:40:20,587 - core.model_loader - INFO - 所有模型加载完成
+2025-12-29 00:40:20,587 - core.flow_manager - INFO - 模型加载完成
+2025-12-29 00:40:20,587 - core.flow_manager - INFO - 进行分类预测...
+2025-12-29 00:40:27,976 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 142
+2025-12-29 00:40:27,976 - core.flow_manager - INFO - 整合分类结果...
+2025-12-29 00:40:27,978 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 142 个
+2025-12-29 00:40:27,985 - core.flow_manager - INFO - 进行回归预测...
+2025-12-29 00:40:28,003 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=716.63, 平均值=5270.91, 最大值=13305.72
+2025-12-29 00:40:28,004 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 146
+2025-12-29 00:40:28,006 - core.flow_manager - INFO - 结果统计:
+2025-12-29 00:40:28,007 - core.flow_manager - INFO - 总样本数: 146 | 预计还款样本数: 142
+2025-12-29 00:40:28,007 - core.flow_manager - INFO - 平均还款概率: 0.8375 | 平均预计还款金额: 5126.50
+2025-12-29 00:40:31,506 - core.result_formatter - INFO - 开始生成案件明细
+2025-12-29 00:40:31,514 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 146
+2025-12-29 00:40:31,515 - core.result_formatter - INFO - 开始生成批次汇总
+2025-12-29 00:40:31,517 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 91.87, '质量标签': '优质', '分类回款率R1': 0.9639, '回归回款率R2': '0.7615', '还款概率均值': 0.8375}
+2025-12-29 00:40:31,517 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 17:18:05,596 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2026-01-11 17:18:05,596 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2026-01-11 17:18:05,621 - core.flow_manager - INFO - 数据加载完成 | 行数: 66
+2026-01-11 17:18:05,621 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 17:18:05,621 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 17:18:05,645 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（56个，占比84.8%）
+
+2026-01-11 17:18:05,645 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 17:18:05,648 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 17:18:05,648 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 17:18:05,651 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 17:18:05,652 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 17:18:05,656 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 17:18:05,658 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 17:18:05,659 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 17:18:05,659 - core.flow_manager - INFO - 加载模型...
+2026-01-11 17:18:05,659 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 17:18:05,659 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 17:18:05,659 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 17:18:06,715 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 17:18:06,715 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 17:18:06,715 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 17:18:06,716 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 17:18:06,716 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 17:18:06,725 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 17:18:06,725 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 17:18:06,725 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 17:18:06,725 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 17:18:06,725 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 17:18:08,553 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-11 17:18:08,553 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 17:18:08,554 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7 个
+2026-01-11 17:18:08,558 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 17:18:08,566 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=468.43, 平均值=2755.36, 最大值=14414.15
+2026-01-11 17:18:08,568 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 66
+2026-01-11 17:18:08,569 - core.flow_manager - INFO - 结果统计:
+2026-01-11 17:18:08,569 - core.flow_manager - INFO - 总样本数: 66 | 预计还款样本数: 7
+2026-01-11 17:18:08,569 - core.flow_manager - INFO - 平均还款概率: 0.1941 | 平均预计还款金额: 292.23
+2026-01-11 17:18:10,396 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 17:18:10,400 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 66
+2026-01-11 17:18:10,400 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 17:18:10,403 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 43.83, '质量标签': '劣质', '分类回款率R1': 0.0437, '回归回款率R2': '0.1058', '还款概率均值': 0.1941}
+2026-01-11 17:18:10,403 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:09:52,202 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表测试.xlsx
+2026-01-11 21:09:52,203 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表测试.xlsx
+2026-01-11 21:09:52,829 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-11 21:09:52,829 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:09:52,830 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:09:52,857 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:09:52,861 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:09:52,861 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:09:52,867 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:09:52,868 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:09:52,869 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:09:52,871 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:09:52,871 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:09:52,871 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:09:52,871 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:09:52,871 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:09:52,871 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:09:53,922 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:09:53,922 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:09:53,922 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:09:53,922 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:09:53,922 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:09:53,930 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:09:53,930 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:09:53,930 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:09:53,930 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:09:53,930 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:09:55,716 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 0
+2026-01-11 21:09:55,717 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:09:55,718 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 0 个
+2026-01-11 21:09:55,718 - core.flow_manager - INFO - 无满足条件的样本，跳过回归预测
+2026-01-11 21:09:55,718 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-11 21:09:55,719 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:09:55,719 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 0
+2026-01-11 21:09:55,719 - core.flow_manager - INFO - 平均还款概率: 0.1506 | 平均预计还款金额: 0.00
+2026-01-11 21:09:55,720 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:09:55,725 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-11 21:09:55,726 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:09:55,727 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 7.53, '质量标签': '劣质', '分类回款率R1': 0.0, '回归回款率R2': '0.0', '还款概率均值': 0.1506}
+2026-01-11 21:09:55,727 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:13:27,892 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-11 21:13:27,892 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-11 21:13:28,324 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-11 21:13:28,324 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:13:28,324 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:13:28,350 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:13:28,351 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:13:28,352 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:13:28,359 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:13:28,360 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:13:28,361 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:13:28,362 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:13:28,362 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:13:28,362 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:13:28,362 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:13:28,362 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:13:28,363 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:13:28,678 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:13:28,678 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:13:28,679 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:13:28,679 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:13:28,679 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:13:28,687 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:13:28,688 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:13:28,688 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:13:28,688 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:13:28,688 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:13:30,174 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 0
+2026-01-11 21:13:30,174 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:13:30,176 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 0 个
+2026-01-11 21:13:30,177 - core.flow_manager - INFO - 无满足条件的样本，跳过回归预测
+2026-01-11 21:13:30,177 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-11 21:13:30,178 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:13:30,178 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 0
+2026-01-11 21:13:30,178 - core.flow_manager - INFO - 平均还款概率: 0.1204 | 平均预计还款金额: 0.00
+2026-01-11 21:13:30,179 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:13:30,199 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-11 21:13:30,199 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:13:30,201 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 6.02, '质量标签': '劣质', '分类回款率R1': 0.0, '回归回款率R2': '0.0', '还款概率均值': 0.1204}
+2026-01-11 21:13:30,201 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:18:54,794 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-11 21:18:54,795 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-11 21:18:55,433 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-11 21:18:55,433 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:18:55,433 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:18:55,459 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:18:55,460 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:18:55,461 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:18:55,467 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:18:55,468 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:18:55,469 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:18:55,470 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:18:55,470 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:18:55,470 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:18:55,470 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:18:55,470 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:18:55,470 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:18:56,352 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:18:56,352 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:18:56,353 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:18:56,353 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:18:56,353 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:18:56,361 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:18:56,362 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:18:56,362 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:18:56,362 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:18:56,362 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:18:58,256 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 0
+2026-01-11 21:18:58,256 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:18:58,257 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 1 个
+2026-01-11 21:18:58,260 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 21:18:58,270 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=8896.81, 平均值=8896.81, 最大值=8896.81
+2026-01-11 21:18:58,271 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-11 21:18:58,272 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:18:58,272 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 0
+2026-01-11 21:18:58,272 - core.flow_manager - INFO - 平均还款概率: 0.1204 | 平均预计还款金额: 17.79
+2026-01-11 21:18:58,272 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:18:58,293 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-11 21:18:58,293 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:18:58,297 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 7.08, '质量标签': '劣质', '分类回款率R1': 0.0019, '回归回款率R2': '0.0013', '还款概率均值': 0.1204}
+2026-01-11 21:18:58,297 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:19:40,700 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/龙潭20231023好分期1000.csv
+2026-01-11 21:19:40,701 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/龙潭20231023好分期1000.csv
+2026-01-11 21:19:40,715 - core.flow_manager - INFO - 数据加载完成 | 行数: 146
+2026-01-11 21:19:40,716 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:19:40,716 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:19:40,734 - core.flow_manager - WARNING - 数据质量提醒：
+  '最低还款额'列缺失值较多（146个，占比100.0%）
+  '借款金额'列缺失值较多（146个，占比100.0%）
+  'APP待还金额'列缺失值较多（146个，占比100.0%）
+
+2026-01-11 21:19:40,734 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:19:40,735 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:19:40,736 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:19:40,741 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:19:40,742 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:19:40,743 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:19:40,744 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:19:40,744 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:19:40,744 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:19:40,744 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:19:40,744 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:19:40,744 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:19:41,031 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:19:41,032 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:19:41,032 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:41,032 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:41,032 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:41,040 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:19:41,040 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:19:41,040 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:19:41,040 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:19:41,040 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:19:42,530 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 142
+2026-01-11 21:19:42,531 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:19:42,532 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 142 个
+2026-01-11 21:19:42,533 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 21:19:42,542 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=716.63, 平均值=5270.91, 最大值=13305.72
+2026-01-11 21:19:42,543 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 146
+2026-01-11 21:19:42,544 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:19:42,544 - core.flow_manager - INFO - 总样本数: 146 | 预计还款样本数: 142
+2026-01-11 21:19:42,544 - core.flow_manager - INFO - 平均还款概率: 0.8375 | 平均预计还款金额: 5126.50
+2026-01-11 21:19:43,789 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:19:43,794 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 146
+2026-01-11 21:19:43,794 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:19:43,796 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 91.87, '质量标签': '优质', '分类回款率R1': 0.9639, '回归回款率R2': '0.7615', '还款概率均值': 0.8375}
+2026-01-11 21:19:43,796 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:19:58,461 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2026-01-11 21:19:58,461 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2026-01-11 21:19:58,550 - core.flow_manager - INFO - 数据加载完成 | 行数: 6823
+2026-01-11 21:19:58,550 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:19:58,552 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:19:58,725 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（6823个，占比100.0%）
+
+2026-01-11 21:19:58,725 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:19:58,726 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:19:58,734 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:19:58,799 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:19:58,800 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:19:58,801 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:19:58,803 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:19:58,803 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:19:58,803 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:19:58,804 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:19:58,805 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:19:58,805 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:19:58,840 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:19:58,841 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:19:58,841 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:58,841 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:58,841 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:19:58,849 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:19:58,849 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:19:58,849 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:19:58,849 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:19:58,849 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:19:59,131 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 3
+2026-01-11 21:19:59,131 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:19:59,134 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 3 个
+2026-01-11 21:19:59,136 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 21:19:59,143 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=3684.59, 平均值=3772.24, 最大值=3890.70
+2026-01-11 21:19:59,144 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 6823
+2026-01-11 21:19:59,145 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:19:59,145 - core.flow_manager - INFO - 总样本数: 6823 | 预计还款样本数: 3
+2026-01-11 21:19:59,145 - core.flow_manager - INFO - 平均还款概率: 0.0089 | 平均预计还款金额: 1.66
+2026-01-11 21:20:00,383 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:20:00,473 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 6823
+2026-01-11 21:20:00,473 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:20:00,475 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 0.61, '质量标签': '劣质', '分类回款率R1': 0.0003, '回归回款率R2': '0.0002', '还款概率均值': 0.0089}
+2026-01-11 21:20:00,475 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 21:25:24,919 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-11 21:25:24,920 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-11 21:25:25,222 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-11 21:25:25,222 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 21:25:25,223 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 21:25:25,243 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 21:25:25,244 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 21:25:25,245 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 21:25:25,249 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 21:25:25,249 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 21:25:25,250 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 21:25:25,251 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 21:25:25,251 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 21:25:25,251 - core.flow_manager - INFO - 加载模型...
+2026-01-11 21:25:25,251 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 21:25:25,252 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:25:25,252 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 21:25:25,525 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:25:25,526 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 21:25:25,526 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:25:25,526 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:25:25,526 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 21:25:25,535 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 21:25:25,535 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 21:25:25,536 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 21:25:25,536 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 21:25:25,536 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 21:25:27,057 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2026-01-11 21:25:27,057 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 21:25:27,058 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2026-01-11 21:25:27,060 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 21:25:27,068 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=8523.01, 平均值=8523.01, 最大值=8523.01
+2026-01-11 21:25:27,068 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-11 21:25:27,069 - core.flow_manager - INFO - 结果统计:
+2026-01-11 21:25:27,069 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 1
+2026-01-11 21:25:27,069 - core.flow_manager - INFO - 平均还款概率: 0.1343 | 平均预计还款金额: 36.58
+2026-01-11 21:25:27,069 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 21:25:27,083 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-11 21:25:27,083 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 21:25:27,087 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 11.89, '质量标签': '劣质', '分类回款率R1': 0.0085, '回归回款率R2': '0.0079', '还款概率均值': 0.1343}
+2026-01-11 21:25:27,087 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-11 22:25:00,701 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/综合数据清洗1.csv
+2026-01-11 22:25:00,701 - core.flow_manager - INFO - 加载数据: D:/LANDrop/综合数据清洗1.csv
+2026-01-11 22:25:00,815 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:25:00,815 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:25:00,818 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:25:01,461 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（17259个，占比61.7%）
+
+2026-01-11 22:25:01,461 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 22:25:01,464 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 22:25:01,500 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 22:25:01,997 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 22:25:02,005 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 22:25:02,009 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 22:25:02,013 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 22:25:02,013 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 22:25:02,014 - core.flow_manager - INFO - 加载模型...
+2026-01-11 22:25:02,014 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 22:25:02,014 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 22:25:02,014 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 22:25:02,390 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 22:25:02,390 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 22:25:02,390 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:25:02,391 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:25:02,391 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:25:02,399 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 22:25:02,399 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 22:25:02,399 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 22:25:02,399 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 22:25:02,399 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 22:25:05,027 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8502
+2026-01-11 22:25:05,028 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 22:25:05,035 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 8502 个
+2026-01-11 22:25:05,041 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 22:25:05,052 - core.flow_manager - ERROR - 全流程执行失败: [22:25:05] D:\bld\xgboost-split_1765326833453\work\src\data\columnar.h:134: Category index from DataFrame has floating point dtype, consider using strings or integers instead.
+2026-01-11 22:27:51,561 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/综合数据清洗.csv
+2026-01-11 22:27:51,561 - core.flow_manager - INFO - 加载数据: D:/LANDrop/综合数据清洗.csv
+2026-01-11 22:27:51,656 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:27:51,656 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:27:51,658 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:27:52,256 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 22:27:52,258 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 22:27:52,298 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 22:27:52,827 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 22:27:52,829 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 22:27:52,830 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 22:27:52,830 - core.flow_manager - ERROR - 特征选择失败，缺少字段：['APP待还金额'] not in index
+2026-01-11 22:27:52,830 - core.flow_manager - ERROR - 全流程执行失败: 缺少字段：['APP待还金额'] not in index
+2026-01-11 22:28:55,419 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/综合数据清洗.csv
+2026-01-11 22:28:55,420 - core.flow_manager - INFO - 加载数据: D:/LANDrop/综合数据清洗.csv
+2026-01-11 22:28:55,423 - core.flow_manager - ERROR - 全流程执行失败: 'utf-8' codec can't decode byte 0xd0 in position 0: invalid continuation byte
+2026-01-11 22:29:55,466 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/综合数据清洗.csv
+2026-01-11 22:29:55,467 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/综合数据清洗.csv
+2026-01-11 22:29:55,566 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:29:55,566 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:29:55,569 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:29:56,126 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 22:29:56,128 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 22:29:56,164 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 22:29:56,665 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 22:29:56,667 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 22:29:56,668 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 22:29:56,668 - core.flow_manager - ERROR - 特征选择失败，缺少字段：['APP待还金额'] not in index
+2026-01-11 22:29:56,668 - core.flow_manager - ERROR - 全流程执行失败: 缺少字段：['APP待还金额'] not in index
+2026-01-11 22:31:06,247 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/PythonProject/DebtPredict/tests/综合数据清洗.csv
+2026-01-11 22:31:06,248 - core.flow_manager - INFO - 加载数据: D:/PythonProject/DebtPredict/tests/综合数据清洗.csv
+2026-01-11 22:31:06,251 - core.flow_manager - ERROR - 全流程执行失败: 'utf-8' codec can't decode byte 0xd0 in position 0: invalid continuation byte
+2026-01-11 22:44:25,231 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:44:25,232 - core.flow_manager - INFO - 加载数据: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:44:44,447 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:44:44,447 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:44:44,456 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:44:44,752 - core.flow_manager - ERROR - 列'借款金额'中检测到1个无效值，示例: ['2024年2月27日']
+2026-01-11 22:44:44,810 - core.flow_manager - ERROR - 列'APP待还金额'中检测到51个无效值，示例: ['融360(易得花)', '乐享家', '乐享借']
+2026-01-11 22:44:44,811 - core.flow_manager - ERROR - 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+列'APP待还金额'包含51个无效值（如：'融360(易得花)'、'乐享家'、'乐享借'）
+2026-01-11 22:44:44,811 - core.flow_manager - ERROR - 全流程执行失败: 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+列'APP待还金额'包含51个无效值（如：'融360(易得花)'、'乐享家'、'乐享借'）
+2026-01-11 22:50:39,157 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:50:39,157 - core.flow_manager - INFO - 加载数据: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:50:56,965 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:50:56,965 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:50:56,975 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:50:57,241 - core.flow_manager - ERROR - 列'借款金额'中检测到1个无效值，示例: ['2024年2月27日']
+2026-01-11 22:50:57,282 - core.flow_manager - ERROR - 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+2026-01-11 22:50:57,283 - core.flow_manager - ERROR - 全流程执行失败: 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+2026-01-11 22:52:08,717 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:52:08,717 - core.flow_manager - INFO - 加载数据: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-11 22:52:25,718 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-11 22:52:25,719 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-11 22:52:25,730 - core.flow_manager - INFO -   清洗数值列...
+2026-01-11 22:52:26,466 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（17270个，占比61.7%）
+
+2026-01-11 22:52:26,466 - core.flow_manager - INFO -   清洗性别列...
+2026-01-11 22:52:26,469 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-11 22:52:26,498 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-11 22:52:26,966 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-11 22:52:26,969 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-11 22:52:26,973 - core.flow_manager - INFO -   选择特征列...
+2026-01-11 22:52:26,996 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-11 22:52:26,997 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-11 22:52:26,997 - core.flow_manager - INFO - 加载模型...
+2026-01-11 22:52:26,997 - core.model_loader - INFO - 开始加载所有模型
+2026-01-11 22:52:26,997 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 22:52:26,997 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-11 22:52:27,471 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 22:52:27,471 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-11 22:52:27,473 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:52:27,473 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:52:27,473 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-11 22:52:27,484 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-11 22:52:27,485 - core.model_loader - INFO - 回归模型加载成功
+2026-01-11 22:52:27,485 - core.model_loader - INFO - 所有模型加载完成
+2026-01-11 22:52:27,485 - core.flow_manager - INFO - 模型加载完成
+2026-01-11 22:52:27,485 - core.flow_manager - INFO - 进行分类预测...
+2026-01-11 22:52:30,598 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 5587
+2026-01-11 22:52:30,598 - core.flow_manager - INFO - 整合分类结果...
+2026-01-11 22:52:30,613 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 5587 个
+2026-01-11 22:52:30,619 - core.flow_manager - INFO - 进行回归预测...
+2026-01-11 22:52:30,645 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=468.43, 平均值=7548.30, 最大值=76900.91
+2026-01-11 22:52:30,647 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 27969
+2026-01-11 22:52:30,649 - core.flow_manager - INFO - 结果统计:
+2026-01-11 22:52:30,649 - core.flow_manager - INFO - 总样本数: 27969 | 预计还款样本数: 5587
+2026-01-11 22:52:30,649 - core.flow_manager - INFO - 平均还款概率: 0.2429 | 平均预计还款金额: 1507.83
+2026-01-11 22:52:33,555 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-11 22:52:34,017 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 27969
+2026-01-11 22:52:34,017 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-11 22:52:34,055 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 62.14, '质量标签': '优质', '分类回款率R1': 0.2166, '回归回款率R2': '0.1801', '还款概率均值': 0.2429}
+2026-01-11 22:52:34,055 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:03:06,169 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:03:06,169 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:03:06,770 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:03:06,770 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:03:06,770 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:03:06,799 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:03:06,801 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:03:06,802 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:03:06,809 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:03:06,810 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:03:06,812 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:03:06,814 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:03:06,814 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:03:06,814 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:03:06,814 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:03:06,815 - core.model_loader - ERROR - 加载堆叠分类模型失败: 堆叠分类模型文件不存在: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:03:06,815 - core.model_loader - ERROR - 加载所有模型失败: 堆叠分类模型文件不存在: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:03:06,815 - core.flow_manager - ERROR - 全流程执行失败: 堆叠分类模型文件不存在: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:04:34,855 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:04:34,855 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:04:35,283 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:04:35,283 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:04:35,284 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:04:35,308 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:04:35,309 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:04:35,310 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:04:35,317 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:04:35,317 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:04:35,318 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:04:35,319 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:04:35,319 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:04:35,319 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:04:35,319 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:04:35,320 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:04:35,320 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:04:36,123 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:04:36,124 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:04:36,124 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:04:36,124 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:04:36,124 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:04:36,132 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:04:36,132 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:04:36,132 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:04:36,132 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:04:36,132 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:04:36,137 - core.flow_manager - ERROR - 全流程执行失败: feature_names mismatch: ['年龄', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息', '逾期天数'] ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:12:59,699 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:12:59,699 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:13:00,168 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:13:00,168 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:13:00,169 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:13:00,194 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:13:00,195 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:13:00,196 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:13:00,204 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:13:00,205 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:13:00,206 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:13:00,207 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:13:00,207 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:13:00,207 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:13:00,207 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:13:00,207 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:13:00,207 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:13:00,400 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:13:00,400 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:13:00,400 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:13:00,400 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:13:00,401 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:13:00,408 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:13:00,409 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:13:00,409 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:13:00,409 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:13:00,409 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:13:00,425 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 19
+2026-01-13 22:13:00,426 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:13:00,428 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 19 个
+2026-01-13 22:13:00,433 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:13:00,440 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=6817.31, 平均值=8500.07, 最大值=11953.47
+2026-01-13 22:13:00,442 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-13 22:13:00,443 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:13:00,443 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 19
+2026-01-13 22:13:00,443 - core.flow_manager - INFO - 平均还款概率: 0.3187 | 平均预计还款金额: 323.00
+2026-01-13 22:13:00,443 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:13:00,465 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-13 22:13:00,465 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:13:00,469 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 33.27, '质量标签': '劣质', '分类回款率R1': 0.0298, '回归回款率R2': '0.023', '还款概率均值': 0.3187}
+2026-01-13 22:13:00,470 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:17:13,292 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:17:13,292 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:17:13,410 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:17:13,410 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:17:13,410 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:17:13,428 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:17:13,429 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:17:13,430 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:17:13,433 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:17:13,434 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:17:13,435 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:17:13,435 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:17:13,435 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:17:13,435 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:17:13,437 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:17:13,437 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:17:13,437 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:17:13,442 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:17:13,442 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:17:13,442 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:13,442 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:13,442 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:13,450 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:17:13,451 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:17:13,451 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:17:13,451 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:17:13,451 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:17:13,461 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 58
+2026-01-13 22:17:13,462 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:17:13,463 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 58 个
+2026-01-13 22:17:13,467 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:17:13,474 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=957.16, 平均值=3983.95, 最大值=11144.16
+2026-01-13 22:17:13,474 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-13 22:17:13,475 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:17:13,475 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 58
+2026-01-13 22:17:13,475 - core.flow_manager - INFO - 平均还款概率: 0.4424 | 平均预计还款金额: 991.71
+2026-01-13 22:17:13,476 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:17:13,488 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-13 22:17:13,488 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:17:13,492 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 72.12, '质量标签': '优质', '分类回款率R1': 0.2468, '回归回款率R2': '0.2139', '还款概率均值': 0.4424}
+2026-01-13 22:17:13,492 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:17:41,636 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:17:41,637 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:17:41,886 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:17:41,886 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:17:41,887 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:17:41,913 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:17:41,913 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:17:41,914 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:17:41,921 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:17:41,922 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:17:41,923 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:17:41,923 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:17:41,924 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:17:41,924 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:17:41,924 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:17:41,924 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:17:41,924 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:17:41,934 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:17:41,934 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:17:41,935 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:41,935 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:41,935 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:17:41,944 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:17:41,944 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:17:41,944 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:17:41,944 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:17:41,944 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:17:41,957 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 19
+2026-01-13 22:17:41,957 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:17:41,959 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 19 个
+2026-01-13 22:17:41,964 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:17:41,971 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=6817.31, 平均值=8500.07, 最大值=11953.47
+2026-01-13 22:17:41,972 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-13 22:17:41,973 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:17:41,973 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 19
+2026-01-13 22:17:41,973 - core.flow_manager - INFO - 平均还款概率: 0.3187 | 平均预计还款金额: 323.00
+2026-01-13 22:17:41,973 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:17:42,001 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-13 22:17:42,001 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:17:42,006 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 33.27, '质量标签': '劣质', '分类回款率R1': 0.0298, '回归回款率R2': '0.023', '还款概率均值': 0.3187}
+2026-01-13 22:17:42,006 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:20:30,715 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:20:30,715 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:20:30,982 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:20:30,982 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:20:30,982 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:20:31,012 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:20:31,013 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:20:31,014 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:20:31,020 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:20:31,021 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:20:31,021 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:20:31,022 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:20:31,022 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:20:31,022 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:20:31,023 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:20:31,023 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:20:31,023 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:20:31,028 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:20:31,028 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:20:31,028 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:31,028 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:31,029 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:31,035 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:20:31,036 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:20:31,036 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:20:31,036 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:20:31,036 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:20:31,047 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 19
+2026-01-13 22:20:31,047 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:20:31,050 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 19 个
+2026-01-13 22:20:31,053 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:20:31,060 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=6817.31, 平均值=8500.07, 最大值=11953.47
+2026-01-13 22:20:31,060 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-13 22:20:31,062 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:20:31,062 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 19
+2026-01-13 22:20:31,062 - core.flow_manager - INFO - 平均还款概率: 0.3187 | 平均预计还款金额: 323.00
+2026-01-13 22:20:31,063 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:20:31,085 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-13 22:20:31,086 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:20:31,089 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 33.27, '质量标签': '劣质', '分类回款率R1': 0.0298, '回归回款率R2': '0.023', '还款概率均值': 0.3187}
+2026-01-13 22:20:31,089 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:20:46,199 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:20:46,199 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:20:46,274 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:20:46,275 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:20:46,275 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:20:46,292 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:20:46,293 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:20:46,293 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:20:46,297 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:20:46,297 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:20:46,298 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:20:46,299 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:20:46,299 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:20:46,299 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:20:46,300 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:20:46,300 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:20:46,300 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:20:46,304 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:20:46,304 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:20:46,305 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:46,305 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:46,305 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:20:46,312 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:20:46,313 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:20:46,313 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:20:46,313 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:20:46,313 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:20:46,323 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 58
+2026-01-13 22:20:46,323 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:20:46,325 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 58 个
+2026-01-13 22:20:46,328 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:20:46,335 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=957.16, 平均值=3983.95, 最大值=11144.16
+2026-01-13 22:20:46,336 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-13 22:20:46,336 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:20:46,336 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 58
+2026-01-13 22:20:46,337 - core.flow_manager - INFO - 平均还款概率: 0.4424 | 平均预计还款金额: 991.71
+2026-01-13 22:20:46,337 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:20:46,349 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-13 22:20:46,349 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:20:46,353 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 72.12, '质量标签': '优质', '分类回款率R1': 0.2468, '回归回款率R2': '0.2139', '还款概率均值': 0.4424}
+2026-01-13 22:20:46,353 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:23:33,543 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:23:33,543 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:23:33,860 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:23:33,860 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:23:33,860 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:23:33,882 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:23:33,883 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:23:33,884 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:23:33,888 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:23:33,889 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:23:33,890 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:23:33,891 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:23:33,891 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:23:33,891 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:23:33,891 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:23:33,891 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-13 22:23:33,891 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-13 22:23:34,312 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:23:34,312 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:23:34,313 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:23:34,313 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:23:34,313 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:23:34,320 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:23:34,320 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:23:34,320 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:23:34,320 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:23:34,320 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:23:36,138 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2026-01-13 22:23:36,138 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:23:36,141 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2026-01-13 22:23:36,144 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:23:36,154 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=8523.01, 平均值=8523.01, 最大值=8523.01
+2026-01-13 22:23:36,154 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-13 22:23:36,155 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:23:36,155 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 1
+2026-01-13 22:23:36,155 - core.flow_manager - INFO - 平均还款概率: 0.1343 | 平均预计还款金额: 36.58
+2026-01-13 22:23:36,156 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:23:36,168 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-13 22:23:36,168 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:23:36,172 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 11.89, '质量标签': '劣质', '分类回款率R1': 0.0085, '回归回款率R2': '0.0079', '还款概率均值': 0.1343}
+2026-01-13 22:23:36,172 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:28:33,444 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:28:33,444 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:28:33,526 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:28:33,526 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:28:33,526 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:28:33,544 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:28:33,545 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:28:33,545 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:28:33,549 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:28:33,549 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:28:33,550 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:28:33,551 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:28:33,551 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:28:33,551 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:28:33,553 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:28:33,553 - core.model_loader - INFO - 开始加载堆叠分类模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-13 22:28:33,554 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-13 22:28:33,597 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:28:33,597 - core.model_loader - INFO - 堆叠分类模型加载成功
+2026-01-13 22:28:33,597 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:28:33,598 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:28:33,598 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:28:33,608 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:28:33,608 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:28:33,608 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:28:33,609 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:28:33,609 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:28:33,639 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2026-01-13 22:28:33,639 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:28:33,640 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2026-01-13 22:28:33,642 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:28:33,649 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=8523.01, 平均值=8523.01, 最大值=8523.01
+2026-01-13 22:28:33,649 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-13 22:28:33,650 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:28:33,650 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 1
+2026-01-13 22:28:33,650 - core.flow_manager - INFO - 平均还款概率: 0.1343 | 平均预计还款金额: 36.58
+2026-01-13 22:28:33,651 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:28:33,663 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-13 22:28:33,663 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:28:33,666 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 11.89, '质量标签': '劣质', '分类回款率R1': 0.0085, '回归回款率R2': '0.0079', '还款概率均值': 0.1343}
+2026-01-13 22:28:33,666 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:49:03,090 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:49:03,091 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:49:03,433 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:49:03,433 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:49:03,433 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:49:03,452 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:49:03,453 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:49:03,454 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:49:03,458 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:49:03,459 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:49:03,460 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:49:03,460 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:49:03,461 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:49:03,461 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:49:03,461 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:49:03,461 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:49:03,461 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_180356.pkl
+2026-01-13 22:49:04,800 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:49:04,800 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-13 22:49:04,800 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:49:04,801 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:49:04,801 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:49:04,809 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:49:04,809 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:49:04,809 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:49:04,809 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:49:04,809 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:49:04,819 - core.flow_manager - ERROR - 全流程执行失败: feature_names mismatch: ['年龄', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息', '逾期天数'] ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:50:03,793 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:50:03,794 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-13 22:50:04,113 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-13 22:50:04,113 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:50:04,113 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:50:04,132 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:50:04,132 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:50:04,133 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:50:04,137 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:50:04,138 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:50:04,139 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:50:04,140 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:50:04,140 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:50:04,140 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:50:04,140 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:50:04,140 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:50:04,140 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:50:05,089 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:50:05,089 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-13 22:50:05,090 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:05,090 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:05,090 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:05,097 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:50:05,097 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:50:05,097 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:50:05,097 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:50:05,098 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:50:05,111 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 58
+2026-01-13 22:50:05,112 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:50:05,114 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 58 个
+2026-01-13 22:50:05,118 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:50:05,126 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=957.16, 平均值=3983.95, 最大值=11144.16
+2026-01-13 22:50:05,127 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-13 22:50:05,128 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:50:05,128 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 58
+2026-01-13 22:50:05,128 - core.flow_manager - INFO - 平均还款概率: 0.4424 | 平均预计还款金额: 991.71
+2026-01-13 22:50:05,129 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:50:05,141 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-13 22:50:05,141 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:50:05,145 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 72.12, '质量标签': '优质', '分类回款率R1': 0.2468, '回归回款率R2': '0.2139', '还款概率均值': 0.4424}
+2026-01-13 22:50:05,145 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-13 22:50:37,098 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:50:37,098 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-13 22:50:37,350 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-13 22:50:37,350 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-13 22:50:37,350 - core.flow_manager - INFO -   清洗数值列...
+2026-01-13 22:50:37,375 - core.flow_manager - INFO -   清洗性别列...
+2026-01-13 22:50:37,376 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-13 22:50:37,377 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-13 22:50:37,383 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-13 22:50:37,384 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-13 22:50:37,384 - core.flow_manager - INFO -   选择特征列...
+2026-01-13 22:50:37,385 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-13 22:50:37,385 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-13 22:50:37,385 - core.flow_manager - INFO - 加载模型...
+2026-01-13 22:50:37,387 - core.model_loader - INFO - 开始加载所有模型
+2026-01-13 22:50:37,387 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:50:37,387 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-13 22:50:37,392 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:50:37,392 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-13 22:50:37,392 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:37,393 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:37,393 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-13 22:50:37,400 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-13 22:50:37,400 - core.model_loader - INFO - 回归模型加载成功
+2026-01-13 22:50:37,400 - core.model_loader - INFO - 所有模型加载完成
+2026-01-13 22:50:37,400 - core.flow_manager - INFO - 模型加载完成
+2026-01-13 22:50:37,400 - core.flow_manager - INFO - 进行分类预测...
+2026-01-13 22:50:37,410 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 19
+2026-01-13 22:50:37,410 - core.flow_manager - INFO - 整合分类结果...
+2026-01-13 22:50:37,412 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 19 个
+2026-01-13 22:50:37,415 - core.flow_manager - INFO - 进行回归预测...
+2026-01-13 22:50:37,422 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=6817.31, 平均值=8500.07, 最大值=11953.47
+2026-01-13 22:50:37,423 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-13 22:50:37,423 - core.flow_manager - INFO - 结果统计:
+2026-01-13 22:50:37,423 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 19
+2026-01-13 22:50:37,424 - core.flow_manager - INFO - 平均还款概率: 0.3187 | 平均预计还款金额: 323.00
+2026-01-13 22:50:37,424 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-13 22:50:37,444 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-13 22:50:37,445 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-13 22:50:37,448 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 33.27, '质量标签': '劣质', '分类回款率R1': 0.0298, '回归回款率R2': '0.023', '还款概率均值': 0.3187}
+2026-01-13 22:50:37,449 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 12:48:24,294 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 12:48:24,295 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 12:48:24,650 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 12:48:24,650 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 12:48:24,650 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 12:48:24,669 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 12:48:24,670 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 12:48:24,671 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 12:48:24,675 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 12:48:24,676 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 12:48:24,676 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 12:48:24,677 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 12:48:24,677 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 12:48:24,677 - core.flow_manager - INFO - 加载模型...
+2026-01-14 12:48:24,678 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:48:24,678 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 12:48:24,678 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 12:48:25,602 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:48:25,603 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:48:25,603 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:48:25,603 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:48:25,603 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:48:25,611 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:48:25,611 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:48:25,611 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:48:25,611 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 12:48:25,612 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 12:48:25,623 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 12:48:25,623 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 12:48:25,625 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7 个
+2026-01-14 12:48:25,630 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 12:48:25,639 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=3382.46, 最大值=4318.24
+2026-01-14 12:48:25,640 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 12:48:25,641 - core.flow_manager - INFO - 结果统计:
+2026-01-14 12:48:25,641 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 7
+2026-01-14 12:48:25,641 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 101.62
+2026-01-14 12:48:25,642 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 12:48:25,655 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 12:48:25,655 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 12:48:25,659 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 30.67, '质量标签': '劣质', '分类回款率R1': 0.0266, '回归回款率R2': '0.0219', '还款概率均值': 0.2987}
+2026-01-14 12:48:25,659 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:34:23,261 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/时光20241117&67.csv
+2026-01-14 17:34:23,262 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/时光20241117&67.csv
+2026-01-14 17:34:23,282 - core.flow_manager - INFO - 数据加载完成 | 行数: 104
+2026-01-14 17:34:23,282 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:34:23,282 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:34:23,296 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（39个，占比37.5%）
+
+2026-01-14 17:34:23,296 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:34:23,298 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:34:23,299 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:34:23,303 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:34:23,303 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:34:23,305 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:34:23,305 - core.flow_manager - ERROR - 特征选择失败，缺少字段：['诉讼总额', '最低还款额', '委案金额'] not in index
+2026-01-14 17:34:23,305 - core.flow_manager - ERROR - 全流程执行失败: 缺少字段：['诉讼总额', '最低还款额', '委案金额'] not in index
+2026-01-14 17:34:33,698 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2026-01-14 17:34:33,699 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/360云栖20240816未诉.csv
+2026-01-14 17:34:33,780 - core.flow_manager - INFO - 数据加载完成 | 行数: 6823
+2026-01-14 17:34:33,780 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:34:33,781 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:34:33,955 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（6823个，占比100.0%）
+
+2026-01-14 17:34:33,955 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:34:33,956 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:34:33,965 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:34:34,035 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:34:34,036 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:34:34,037 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:34:34,039 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:34:34,039 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:34:34,039 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:34:34,039 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:34:34,039 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:34:34,039 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:34:37,942 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:34:37,942 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:34:37,943 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:34:37,943 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:34:37,943 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:34:37,950 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:34:37,950 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:34:37,950 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:34:37,950 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:34:37,951 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:34:37,998 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 1
+2026-01-14 17:34:37,999 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:34:38,003 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 1 个
+2026-01-14 17:34:38,007 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:34:38,014 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=3679.90, 平均值=3679.90, 最大值=3679.90
+2026-01-14 17:34:38,015 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 6823
+2026-01-14 17:34:38,016 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:34:38,016 - core.flow_manager - INFO - 总样本数: 6823 | 预计还款样本数: 1
+2026-01-14 17:34:38,016 - core.flow_manager - INFO - 平均还款概率: 0.0263 | 平均预计还款金额: 0.54
+2026-01-14 17:34:39,597 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:34:39,694 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 6823
+2026-01-14 17:34:39,694 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:34:39,698 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 1.37, '质量标签': '劣质', '分类回款率R1': 0.0001, '回归回款率R2': '0.0001', '还款概率均值': 0.0263}
+2026-01-14 17:34:39,698 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:35:11,809 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/全民钱包20250414&30.csv
+2026-01-14 17:35:11,809 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/全民钱包20250414&30.csv
+2026-01-14 17:35:11,826 - core.flow_manager - INFO - 数据加载完成 | 行数: 30
+2026-01-14 17:35:11,826 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:35:11,826 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:35:11,841 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（30个，占比100.0%）
+
+2026-01-14 17:35:11,841 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:35:11,841 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:35:11,842 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:35:11,843 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:35:11,844 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:35:11,845 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:35:11,846 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:35:11,846 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:35:11,846 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:35:11,846 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:35:11,846 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:35:11,846 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:35:11,851 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:35:11,851 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:35:11,852 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:11,852 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:11,852 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:11,859 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:35:11,859 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:35:11,859 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:35:11,859 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:35:11,860 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:35:11,870 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 4
+2026-01-14 17:35:11,870 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:35:11,872 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 4 个
+2026-01-14 17:35:11,876 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:35:11,883 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=6986.08, 平均值=8535.75, 最大值=9347.22
+2026-01-14 17:35:11,884 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 30
+2026-01-14 17:35:11,885 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:35:11,885 - core.flow_manager - INFO - 总样本数: 30 | 预计还款样本数: 4
+2026-01-14 17:35:11,885 - core.flow_manager - INFO - 平均还款概率: 0.3768 | 平均预计还款金额: 1138.10
+2026-01-14 17:35:12,979 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:35:12,984 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 30
+2026-01-14 17:35:12,984 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:35:12,987 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 68.84, '质量标签': '优质', '分类回款率R1': 0.1195, '回归回款率R2': '0.0863', '还款概率均值': 0.3768}
+2026-01-14 17:35:12,987 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:35:36,848 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2026-01-14 17:35:36,848 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件批次拆分/微财未诉工单.csv
+2026-01-14 17:35:36,863 - core.flow_manager - INFO - 数据加载完成 | 行数: 66
+2026-01-14 17:35:36,863 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:35:36,864 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:35:36,877 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（56个，占比84.8%）
+
+2026-01-14 17:35:36,878 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:35:36,878 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:35:36,878 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:35:36,881 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:35:36,882 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:35:36,883 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:35:36,884 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:35:36,884 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:35:36,884 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:35:36,884 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:35:36,884 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:35:36,884 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:35:36,889 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:35:36,889 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:35:36,889 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:36,889 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:36,889 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:35:36,896 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:35:36,896 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:35:36,897 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:35:36,897 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:35:36,897 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:35:36,907 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 9
+2026-01-14 17:35:36,907 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:35:36,909 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 9 个
+2026-01-14 17:35:36,912 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:35:36,917 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=1495.57, 平均值=4376.35, 最大值=14831.69
+2026-01-14 17:35:36,918 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 66
+2026-01-14 17:35:36,919 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:35:36,919 - core.flow_manager - INFO - 总样本数: 66 | 预计还款样本数: 9
+2026-01-14 17:35:36,919 - core.flow_manager - INFO - 平均还款概率: 0.2873 | 平均预计还款金额: 596.77
+2026-01-14 17:35:38,022 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:35:38,028 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 66
+2026-01-14 17:35:38,028 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:35:38,030 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.37, '质量标签': '优质', '分类回款率R1': 0.094, '回归回款率R2': '0.216', '还款概率均值': 0.2873}
+2026-01-14 17:35:38,030 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:37:04,933 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:37:04,934 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:37:05,582 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 17:37:05,582 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:37:05,582 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:37:05,606 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:37:05,606 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:37:05,607 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:37:05,613 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:37:05,614 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:37:05,614 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:37:05,615 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:37:05,615 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:37:05,615 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:37:05,616 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:37:05,616 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:37:05,616 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:37:05,621 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:37:05,621 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:37:05,622 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:37:05,622 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:37:05,622 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:37:05,629 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:37:05,629 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:37:05,629 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:37:05,629 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:37:05,630 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:37:05,640 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 17:37:05,640 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:37:05,642 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 8 个
+2026-01-14 17:37:05,645 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:37:05,651 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8030.48, 最大值=9856.02
+2026-01-14 17:37:05,652 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 17:37:05,653 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:37:05,653 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 8
+2026-01-14 17:37:05,653 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 128.49
+2026-01-14 17:37:05,653 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:37:05,672 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 17:37:05,673 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:37:05,676 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 22.1, '质量标签': '劣质', '分类回款率R1': 0.0126, '回归回款率R2': '0.0092', '还款概率均值': 0.2974}
+2026-01-14 17:37:05,676 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:38:02,324 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:38:02,324 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:38:02,754 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 17:38:02,754 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:38:02,754 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:38:02,778 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:38:02,778 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:38:02,779 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:38:02,786 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:38:02,787 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:38:02,788 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:38:02,789 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:38:02,789 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:38:02,789 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:38:02,789 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:38:02,789 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:38:02,789 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:38:03,716 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:38:03,716 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:38:03,717 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:38:03,717 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:38:03,717 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:38:03,724 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:38:03,725 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:38:03,725 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:38:03,725 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:38:03,725 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:38:03,736 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 17:38:03,737 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:38:03,741 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 63 个
+2026-01-14 17:38:03,745 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:38:03,752 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8706.31, 最大值=14946.01
+2026-01-14 17:38:03,752 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 17:38:03,753 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:38:03,753 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 8
+2026-01-14 17:38:03,754 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 1097.00
+2026-01-14 17:38:03,754 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:38:03,774 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 17:38:03,775 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:38:03,779 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.52, '质量标签': '优质', '分类回款率R1': 0.1043, '回归回款率R2': '0.0781', '还款概率均值': 0.2974}
+2026-01-14 17:38:03,779 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:47:12,934 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:47:12,934 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:47:13,354 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 17:47:13,355 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:47:13,355 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:47:13,379 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:47:13,380 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:47:13,381 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:47:13,387 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:47:13,388 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:47:13,389 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:47:13,390 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:47:13,390 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:47:13,390 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:47:13,390 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:47:13,390 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:47:13,390 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:47:14,360 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:47:14,360 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:47:14,361 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:14,361 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:14,361 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:14,369 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:47:14,369 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:47:14,369 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:47:14,369 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:47:14,369 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:47:14,381 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 17:47:14,381 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:47:14,385 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 63 个
+2026-01-14 17:47:14,389 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:47:14,395 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8706.31, 最大值=14946.01
+2026-01-14 17:47:14,396 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 17:47:14,397 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:47:14,397 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 8
+2026-01-14 17:47:14,397 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 1097.00
+2026-01-14 17:47:14,398 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:47:14,418 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 17:47:14,418 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:47:14,422 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.52, '质量标签': '优质', '分类回款率R1': 0.1043, '回归回款率R2': '0.0781', '还款概率均值': 0.2974}
+2026-01-14 17:47:14,423 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:47:27,230 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 17:47:27,230 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 17:47:27,357 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 17:47:27,358 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:47:27,358 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:47:27,375 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:47:27,376 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:47:27,377 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:47:27,381 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:47:27,381 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:47:27,382 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:47:27,383 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:47:27,383 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:47:27,383 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:47:27,384 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:47:27,384 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:47:27,384 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:47:27,388 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:47:27,388 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:47:27,389 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:27,389 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:27,389 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:47:27,396 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:47:27,396 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:47:27,397 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:47:27,397 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:47:27,397 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:47:27,407 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 17:47:27,407 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:47:27,409 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 48 个
+2026-01-14 17:47:27,413 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:47:27,419 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=5806.50, 最大值=11167.41
+2026-01-14 17:47:27,419 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 17:47:27,420 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:47:27,420 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 7
+2026-01-14 17:47:27,420 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 1196.19
+2026-01-14 17:47:27,421 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:47:27,433 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 17:47:27,433 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:47:27,437 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.94, '质量标签': '优质', '分类回款率R1': 0.2942, '回归回款率R2': '0.258', '还款概率均值': 0.2987}
+2026-01-14 17:47:27,437 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 17:48:27,590 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:48:27,590 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 17:48:27,822 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 17:48:27,823 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 17:48:27,823 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 17:48:27,850 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 17:48:27,851 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 17:48:27,852 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 17:48:27,857 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 17:48:27,858 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 17:48:27,859 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 17:48:27,859 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 17:48:27,859 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 17:48:27,860 - core.flow_manager - INFO - 加载模型...
+2026-01-14 17:48:27,860 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 17:48:27,860 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:48:27,860 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 17:48:27,866 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:48:27,866 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 17:48:27,866 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:48:27,866 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:48:27,866 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 17:48:27,874 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 17:48:27,874 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 17:48:27,874 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 17:48:27,874 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 17:48:27,874 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 17:48:27,885 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 17:48:27,885 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 17:48:27,887 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 63 个
+2026-01-14 17:48:27,891 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 17:48:27,898 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8706.31, 最大值=14946.01
+2026-01-14 17:48:27,898 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 17:48:27,899 - core.flow_manager - INFO - 结果统计:
+2026-01-14 17:48:27,899 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 8
+2026-01-14 17:48:27,900 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 1097.00
+2026-01-14 17:48:27,900 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 17:48:27,921 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 17:48:27,921 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 17:48:27,926 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.52, '质量标签': '优质', '分类回款率R1': 0.1043, '回归回款率R2': '0.0781', '还款概率均值': 0.2974}
+2026-01-14 17:48:27,926 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 18:01:59,325 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 18:01:59,325 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 18:01:59,799 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 18:01:59,799 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 18:01:59,799 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 18:01:59,826 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 18:01:59,826 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 18:01:59,827 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 18:01:59,835 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 18:01:59,836 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 18:01:59,836 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 18:01:59,838 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 18:01:59,838 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 18:01:59,838 - core.flow_manager - INFO - 加载模型...
+2026-01-14 18:01:59,838 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 18:01:59,838 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:01:59,838 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:02:00,884 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:02:00,884 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 18:02:00,884 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:00,884 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:00,885 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:00,891 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:02:00,891 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 18:02:00,891 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 18:02:00,891 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 18:02:00,891 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 18:02:00,903 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 18:02:00,903 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 18:02:00,907 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 63 个
+2026-01-14 18:02:00,912 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 18:02:00,918 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8706.31, 最大值=14946.01
+2026-01-14 18:02:00,919 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 18:02:00,920 - core.flow_manager - INFO - 结果统计:
+2026-01-14 18:02:00,920 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 63
+2026-01-14 18:02:00,920 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 1097.00
+2026-01-14 18:02:00,920 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 18:02:00,941 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 18:02:00,941 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 18:02:00,945 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.52, '质量标签': '优质', '分类回款率R1': 0.1043, '回归回款率R2': '0.0781', '还款概率均值': 0.2974}
+2026-01-14 18:02:00,945 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 18:02:54,543 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 18:02:54,544 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 18:02:54,636 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 18:02:54,636 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 18:02:54,636 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 18:02:54,657 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 18:02:54,658 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 18:02:54,659 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 18:02:54,663 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 18:02:54,664 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 18:02:54,665 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 18:02:54,666 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 18:02:54,666 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 18:02:54,666 - core.flow_manager - INFO - 加载模型...
+2026-01-14 18:02:54,666 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 18:02:54,666 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:02:54,667 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:02:54,672 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:02:54,672 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 18:02:54,673 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:54,673 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:54,673 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:02:54,680 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:02:54,680 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 18:02:54,680 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 18:02:54,681 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 18:02:54,681 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 18:02:54,692 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 18:02:54,692 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 18:02:54,695 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 48 个
+2026-01-14 18:02:54,699 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 18:02:54,705 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=5806.50, 最大值=11167.41
+2026-01-14 18:02:54,705 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 18:02:54,706 - core.flow_manager - INFO - 结果统计:
+2026-01-14 18:02:54,706 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 48
+2026-01-14 18:02:54,706 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 1196.19
+2026-01-14 18:02:54,707 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 18:02:54,716 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 18:02:54,717 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 18:02:54,720 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.94, '质量标签': '优质', '分类回款率R1': 0.2942, '回归回款率R2': '0.258', '还款概率均值': 0.2987}
+2026-01-14 18:02:54,720 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 18:12:28,983 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 18:12:28,983 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 18:12:29,342 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 18:12:29,342 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 18:12:29,342 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 18:12:29,362 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 18:12:29,362 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 18:12:29,363 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 18:12:29,367 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 18:12:29,369 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 18:12:29,370 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 18:12:29,371 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 18:12:29,371 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 18:12:29,371 - core.flow_manager - INFO - 加载模型...
+2026-01-14 18:12:29,371 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 18:12:29,372 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:12:29,372 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:12:30,306 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:12:30,306 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 18:12:30,307 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:12:30,307 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:12:30,307 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:12:30,315 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:12:30,315 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 18:12:30,315 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 18:12:30,315 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 18:12:30,315 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 18:12:30,327 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 18:12:30,327 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 18:12:30,329 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 27 个
+2026-01-14 18:12:30,333 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 18:12:30,341 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=5281.80, 最大值=10854.47
+2026-01-14 18:12:30,342 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 18:12:30,343 - core.flow_manager - INFO - 结果统计:
+2026-01-14 18:12:30,343 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 27
+2026-01-14 18:12:30,343 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 612.05
+2026-01-14 18:12:30,343 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 18:12:30,356 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 18:12:30,357 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 18:12:30,361 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.94, '质量标签': '优质', '分类回款率R1': 0.1513, '回归回款率R2': '0.132', '还款概率均值': 0.2987}
+2026-01-14 18:12:30,361 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 18:13:10,838 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 18:13:10,838 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 18:13:11,098 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 18:13:11,098 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 18:13:11,098 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 18:13:11,121 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 18:13:11,122 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 18:13:11,123 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 18:13:11,129 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 18:13:11,129 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 18:13:11,130 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 18:13:11,131 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 18:13:11,131 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 18:13:11,131 - core.flow_manager - INFO - 加载模型...
+2026-01-14 18:13:11,132 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 18:13:11,132 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:13:11,132 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 18:13:11,136 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:13:11,136 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 18:13:11,137 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:13:11,137 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:13:11,137 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 18:13:11,144 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 18:13:11,145 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 18:13:11,145 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 18:13:11,145 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 18:13:11,145 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 18:13:11,155 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 18:13:11,155 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 18:13:11,157 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 31 个
+2026-01-14 18:13:11,161 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 18:13:11,167 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8520.12, 最大值=11953.47
+2026-01-14 18:13:11,168 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 18:13:11,168 - core.flow_manager - INFO - 结果统计:
+2026-01-14 18:13:11,169 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 31
+2026-01-14 18:13:11,169 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 528.25
+2026-01-14 18:13:11,169 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 18:13:11,188 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 18:13:11,189 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 18:13:11,192 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 45.18, '质量标签': '劣质', '分类回款率R1': 0.0531, '回归回款率R2': '0.0376', '还款概率均值': 0.2974}
+2026-01-14 18:13:11,193 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 21:14:13,308 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 21:14:13,309 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 21:14:13,811 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 21:14:13,811 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:14:13,812 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:14:13,840 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 21:14:13,843 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 21:14:13,844 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 21:14:13,850 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 21:14:13,851 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 21:14:13,853 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 21:14:13,855 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 21:14:13,855 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 21:14:13,855 - core.flow_manager - INFO - 加载模型...
+2026-01-14 21:14:13,855 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 21:14:13,855 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:14:13,856 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:14:15,262 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:14:15,262 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 21:14:15,262 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:14:15,262 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:14:15,262 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:14:15,270 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:14:15,270 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 21:14:15,270 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 21:14:15,270 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 21:14:15,270 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 21:14:15,286 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 21:14:15,286 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 21:14:15,288 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 8 个
+2026-01-14 21:14:15,292 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 21:14:15,299 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8030.48, 最大值=9856.02
+2026-01-14 21:14:15,300 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 21:14:15,301 - core.flow_manager - INFO - 结果统计:
+2026-01-14 21:14:15,301 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 8
+2026-01-14 21:14:15,301 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 128.49
+2026-01-14 21:14:15,301 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 21:14:15,323 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 21:14:15,323 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 21:14:15,327 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 22.1, '质量标签': '劣质', '分类回款率R1': 0.0126, '回归回款率R2': '0.0092', '还款概率均值': 0.2974}
+2026-01-14 21:14:15,327 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 21:15:28,872 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 21:15:28,872 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 21:15:28,983 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 21:15:28,983 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:15:28,983 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 21:15:29,015 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 21:15:29,015 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 21:15:29,015 - core.flow_manager - INFO - 加载模型...
+2026-01-14 21:15:29,015 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 21:15:29,015 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:15:29,015 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:15:29,026 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:15:29,030 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 21:15:29,030 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:15:29,030 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:15:29,030 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:15:29,037 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:15:29,037 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 21:15:29,037 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 21:15:29,037 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 21:15:29,037 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 21:15:29,049 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 21:15:29,049 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 21:15:29,051 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7 个
+2026-01-14 21:15:29,055 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 21:15:29,061 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=3382.46, 最大值=4318.24
+2026-01-14 21:15:29,063 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 21:15:29,063 - core.flow_manager - INFO - 结果统计:
+2026-01-14 21:15:29,063 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 7
+2026-01-14 21:15:29,063 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 101.62
+2026-01-14 21:15:29,065 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 21:15:29,075 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 21:15:29,077 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 21:15:29,080 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 30.67, '质量标签': '劣质', '分类回款率R1': 0.0266, '回归回款率R2': '0.0219', '还款概率均值': 0.2987}
+2026-01-14 21:15:29,080 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 21:17:04,762 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/数据库/卓越科技/案件详情.xlsx
+2026-01-14 21:17:04,762 - core.flow_manager - INFO - 加载数据: D:/数据库/卓越科技/案件详情.xlsx
+2026-01-14 21:17:17,560 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-14 21:17:17,560 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:17:17,570 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:17:17,804 - core.flow_manager - ERROR - 列'借款金额'中检测到1个无效值，示例: ['2024年2月27日']
+2026-01-14 21:17:17,851 - core.flow_manager - ERROR - 列'APP待还金额'中检测到51个无效值，示例: ['融360(易得花)', '乐享家', '乐享借']
+2026-01-14 21:17:17,851 - core.flow_manager - ERROR - 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+列'APP待还金额'包含51个无效值（如：'融360(易得花)'、'乐享家'、'乐享借'）
+2026-01-14 21:17:17,851 - core.flow_manager - ERROR - 全流程执行失败: 数值列包含无效数据：
+列'借款金额'包含1个无效值（如：'2024年2月27日'）
+列'APP待还金额'包含51个无效值（如：'融360(易得花)'、'乐享家'、'乐享借'）
+2026-01-14 21:26:46,589 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-14 21:26:46,590 - core.flow_manager - INFO - 加载数据: D:/LANDrop/案件详情_带回款标记.xlsx
+2026-01-14 21:26:59,240 - core.flow_manager - INFO - 数据加载完成 | 行数: 27969
+2026-01-14 21:26:59,240 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:26:59,247 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:26:59,803 - core.flow_manager - WARNING - 数据质量提醒：
+  'APP待还金额'列缺失值较多（17270个，占比61.7%）
+
+2026-01-14 21:26:59,803 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 21:26:59,805 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 21:26:59,832 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 21:27:00,201 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 21:27:00,202 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 21:27:00,204 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 21:27:00,207 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 21:27:00,207 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 21:27:00,207 - core.flow_manager - INFO - 加载模型...
+2026-01-14 21:27:00,207 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 21:27:00,207 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:27:00,207 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:27:01,169 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:27:01,170 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 21:27:01,170 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:27:01,170 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:27:01,170 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:27:01,178 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:27:01,178 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 21:27:01,178 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 21:27:01,179 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 21:27:01,179 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 21:27:01,313 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7231
+2026-01-14 21:27:01,313 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 21:27:01,325 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.5）: 7231 个
+2026-01-14 21:27:01,332 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 21:27:01,361 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=477.21, 平均值=7293.56, 最大值=75888.12
+2026-01-14 21:27:01,362 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 27969
+2026-01-14 21:27:01,363 - core.flow_manager - INFO - 结果统计:
+2026-01-14 21:27:01,363 - core.flow_manager - INFO - 总样本数: 27969 | 预计还款样本数: 7231
+2026-01-14 21:27:01,363 - core.flow_manager - INFO - 平均还款概率: 0.3540 | 平均预计还款金额: 1885.65
+2026-01-14 21:27:05,934 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 21:27:06,288 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 27969
+2026-01-14 21:27:06,289 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 21:27:06,312 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 67.7, '质量标签': '优质', '分类回款率R1': 0.2691, '回归回款率R2': '0.2253', '还款概率均值': 0.354}
+2026-01-14 21:27:06,312 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 21:56:03,856 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 21:56:03,856 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 21:56:04,161 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 21:56:04,161 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:56:04,161 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:56:04,179 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 21:56:04,180 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 21:56:04,180 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 21:56:04,184 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 21:56:04,185 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 21:56:04,186 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 21:56:04,187 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 21:56:04,187 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 21:56:04,187 - core.flow_manager - INFO - 加载模型...
+2026-01-14 21:56:04,187 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 21:56:04,187 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:56:04,187 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:56:05,117 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:56:05,117 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 21:56:05,118 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:05,118 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:05,118 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:05,125 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:56:05,126 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 21:56:05,126 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 21:56:05,126 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 21:56:05,126 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 21:56:05,138 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 21:56:05,138 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 21:56:05,140 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 27 个
+2026-01-14 21:56:05,144 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 21:56:05,152 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=5281.80, 最大值=10854.47
+2026-01-14 21:56:05,153 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 21:56:05,154 - core.flow_manager - INFO - 结果统计:
+2026-01-14 21:56:05,154 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 27
+2026-01-14 21:56:05,154 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 612.05
+2026-01-14 21:56:05,155 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 21:56:05,167 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 21:56:05,167 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 21:56:05,171 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.94, '质量标签': '优质', '分类回款率R1': 0.1513, '回归回款率R2': '0.132', '还款概率均值': 0.2987}
+2026-01-14 21:56:05,171 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 21:56:32,371 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 21:56:32,371 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/2.xlsx
+2026-01-14 21:56:32,735 - core.flow_manager - INFO - 数据加载完成 | 行数: 500
+2026-01-14 21:56:32,735 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 21:56:32,738 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 21:56:32,771 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 21:56:32,773 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 21:56:32,775 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 21:56:32,782 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 21:56:32,783 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 21:56:32,784 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 21:56:32,785 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 21:56:32,785 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 21:56:32,785 - core.flow_manager - INFO - 加载模型...
+2026-01-14 21:56:32,785 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 21:56:32,786 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:56:32,786 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 21:56:32,790 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:56:32,792 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 21:56:32,792 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:32,792 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:32,792 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 21:56:32,799 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 21:56:32,799 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 21:56:32,799 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 21:56:32,799 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 21:56:32,799 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 21:56:32,810 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 8
+2026-01-14 21:56:32,810 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 21:56:32,813 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 31 个
+2026-01-14 21:56:32,817 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 21:56:32,824 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=5470.23, 平均值=8520.12, 最大值=11953.47
+2026-01-14 21:56:32,824 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 500
+2026-01-14 21:56:32,825 - core.flow_manager - INFO - 结果统计:
+2026-01-14 21:56:32,825 - core.flow_manager - INFO - 总样本数: 500 | 预计还款样本数: 31
+2026-01-14 21:56:32,825 - core.flow_manager - INFO - 平均还款概率: 0.2974 | 平均预计还款金额: 528.25
+2026-01-14 21:56:32,826 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 21:56:32,845 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 500
+2026-01-14 21:56:32,845 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 21:56:32,849 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 45.18, '质量标签': '劣质', '分类回款率R1': 0.0531, '回归回款率R2': '0.0376', '还款概率均值': 0.2974}
+2026-01-14 21:56:32,849 - core.result_formatter - INFO - 批次汇总生成完成
+2026-01-14 22:01:29,514 - core.flow_manager - INFO - 开始执行全流程 | 要素表路径: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 22:01:29,515 - core.flow_manager - INFO - 加载数据: D:/xwechat_files/wxid_9fj8xi4agtgz12_23cf/msg/file/2026-01/要素表模板.xlsx
+2026-01-14 22:01:29,826 - core.flow_manager - INFO - 数据加载完成 | 行数: 233
+2026-01-14 22:01:29,826 - core.flow_manager - INFO - 开始数据清洗...
+2026-01-14 22:01:29,827 - core.flow_manager - INFO -   清洗数值列...
+2026-01-14 22:01:29,847 - core.flow_manager - INFO -   清洗性别列...
+2026-01-14 22:01:29,848 - core.flow_manager - INFO -   清洗立案状态列...
+2026-01-14 22:01:29,849 - core.flow_manager - INFO -   清洗平台规模列...
+2026-01-14 22:01:29,853 - core.flow_manager - INFO -   计算汇总金额...
+2026-01-14 22:01:29,854 - core.flow_manager - INFO -   转换分类列类型...
+2026-01-14 22:01:29,855 - core.flow_manager - INFO -   选择特征列...
+2026-01-14 22:01:29,856 - core.flow_manager - INFO - 数据清洗完成 | 特征数量: 10
+2026-01-14 22:01:29,856 - core.flow_manager - INFO - 特征名称: ['年龄', '逾期天数', '性别', '平台规模_数字', '诉讼总额', 'APP待还金额', '最低还款额', '借款金额', '委案金额', '利息']
+2026-01-14 22:01:29,856 - core.flow_manager - INFO - 加载模型...
+2026-01-14 22:01:29,856 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 22:01:29,856 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 22:01:29,857 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 22:01:30,837 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 22:01:30,837 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 22:01:30,838 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 22:01:30,838 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 22:01:30,838 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 22:01:30,846 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 22:01:30,846 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 22:01:30,847 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 22:01:30,847 - core.flow_manager - INFO - 模型加载完成
+2026-01-14 22:01:30,847 - core.flow_manager - INFO - 进行分类预测...
+2026-01-14 22:01:30,859 - core.flow_manager - INFO - 分类预测完成 | 预计还款样本数: 7
+2026-01-14 22:01:30,859 - core.flow_manager - INFO - 整合分类结果...
+2026-01-14 22:01:30,861 - core.flow_manager - INFO - 筛选回归样本 | 满足条件（概率 ≥ 0.4）: 27 个
+2026-01-14 22:01:30,865 - core.flow_manager - INFO - 进行回归预测...
+2026-01-14 22:01:30,873 - core.flow_manager - INFO - 回归预测完成 | 预测金额分布: 最小值=2524.36, 平均值=5281.80, 最大值=10854.47
+2026-01-14 22:01:30,874 - core.flow_manager - INFO - 全流程执行完成 | 最终行数: 233
+2026-01-14 22:01:30,875 - core.flow_manager - INFO - 结果统计:
+2026-01-14 22:01:30,875 - core.flow_manager - INFO - 总样本数: 233 | 预计还款样本数: 27
+2026-01-14 22:01:30,875 - core.flow_manager - INFO - 平均还款概率: 0.2987 | 平均预计还款金额: 612.05
+2026-01-14 22:01:30,876 - core.result_formatter - INFO - 开始生成案件明细
+2026-01-14 22:01:30,890 - core.result_formatter - INFO - 案件明细生成完成 | 案件数: 233
+2026-01-14 22:01:30,890 - core.result_formatter - INFO - 开始生成批次汇总
+2026-01-14 22:01:30,895 - core.result_formatter - INFO - 质量评分计算完成: {'综合质量评分': 64.94, '质量标签': '优质', '分类回款率R1': 0.1513, '回归回款率R2': '0.132', '还款概率均值': 0.2987}
+2026-01-14 22:01:30,895 - core.result_formatter - INFO - 批次汇总生成完成

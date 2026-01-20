@@ -1,0 +1,5 @@
+# 忽略大文件
+_internal/xgboost/lib/xgboost.dll
+卓腾预测模型.zip
+_internal/mkl_avx512.2.dll
+_internal/mkl_core.2.dll

@@ -1,0 +1,15 @@
+name: debtpredict
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  - joblib
+  - pytest
+  - openpyxl
+  - pyinstaller
+prefix: /Users/ls/miniforge3/envs/debtpredict

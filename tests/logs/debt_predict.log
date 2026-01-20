@@ -1,0 +1,121 @@
+2026-01-14 11:09:14,641 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 11:09:14,641 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 11:09:14,641 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 11:09:15,895 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 11:09:15,895 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 11:09:15,896 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:09:15,896 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:09:15,897 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:09:15,905 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 11:09:15,905 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 11:09:15,905 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 11:30:51,899 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 11:30:51,899 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 11:30:51,899 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 11:30:53,021 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 11:30:53,022 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 11:30:53,022 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:30:53,022 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:30:53,022 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 11:30:53,031 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 11:30:53,031 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 11:30:53,031 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:12:05,629 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:12:05,629 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:12:05,629 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:12:06,755 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:12:06,755 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:12:06,756 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:12:06,757 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:12:06,757 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:12:06,764 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:12:06,765 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:12:06,765 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:16:47,746 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:16:47,747 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:16:47,747 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:16:48,733 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:16:48,733 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:16:48,734 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:16:48,734 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:16:48,734 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:16:48,741 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:16:48,741 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:16:48,742 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:17:42,304 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:17:42,304 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:17:42,305 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:17:43,229 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:17:43,230 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:17:43,230 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:17:43,230 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:17:43,231 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:17:43,238 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:17:43,238 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:17:43,238 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:18:30,888 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:18:30,888 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:18:30,888 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:18:31,851 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:18:31,851 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:18:31,852 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:18:31,852 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:18:31,852 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:18:31,860 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:18:31,860 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:18:31,860 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:19:03,678 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:19:03,678 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:19:03,678 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:19:04,614 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:19:04,614 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:19:04,615 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:04,615 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:04,615 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:04,623 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:19:04,623 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:19:04,623 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:19:29,068 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:19:29,068 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:19:29,069 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:19:30,078 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:19:30,079 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:19:30,079 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:30,079 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:30,080 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:19:30,087 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:19:30,087 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:19:30,087 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:21:33,453 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:21:33,453 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:21:33,453 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260113_221042.pkl
+2026-01-14 12:21:34,387 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:21:34,387 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:21:34,388 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:21:34,388 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:21:34,388 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:21:34,395 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:21:34,395 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:21:34,395 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:42:17,661 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:42:18,581 - core.model_loader - INFO - 开始加载堆叠模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-14 12:42:18,581 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\stacking_model_20251222_194645.pkl
+2026-01-14 12:42:19,085 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:42:19,085 - core.model_loader - INFO - 堆叠模型加载成功
+2026-01-14 12:42:19,085 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:42:19,086 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:42:19,086 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:42:19,094 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:42:19,095 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:42:19,095 - core.model_loader - INFO - 所有模型加载完成
+2026-01-14 12:43:08,820 - core.model_loader - INFO - 开始加载所有模型
+2026-01-14 12:43:08,820 - core.model_loader - INFO - 开始加载XGBoost分类模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 12:43:08,820 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_classifier_20260114_123647.pkl
+2026-01-14 12:43:09,926 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:43:09,926 - core.model_loader - INFO - XGBoost分类模型加载成功
+2026-01-14 12:43:09,927 - core.model_loader - INFO - 找到最新回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:43:09,927 - core.model_loader - INFO - 开始加载回归模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:43:09,927 - core.model_loader - INFO - 📂 加载模型: D:\PythonProject\DebtPredict\resources\models\xgb_reg_model_20251222_232441.pkl
+2026-01-14 12:43:09,935 - core.model_loader - INFO - ✅ 模型加载完成
+2026-01-14 12:43:09,935 - core.model_loader - INFO - 回归模型加载成功
+2026-01-14 12:43:09,935 - core.model_loader - INFO - 所有模型加载完成
